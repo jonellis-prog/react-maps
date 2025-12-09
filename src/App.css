@@ -1,3 +1,8 @@
+@import './leaflet.css';
+.map {
+  height:550px;
+
+}
 .App {
   text-align: center;
 }
